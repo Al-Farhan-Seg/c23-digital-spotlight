@@ -3,162 +3,644 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>The Modest Muse | Modesty Meets Style</title>
     <meta
       name="description"
       content="The Modest Muse offers thoughtfully selected modest fashion for women and men in Uganda. Enquire and order through WhatsApp."
     />
-    <meta name="theme-color" content="#202020" />
-    <title>The Modest Muse | Modesty Meets Style</title>
+    <meta name="theme-color" content="#e6ddd5" />
+    <link rel="canonical" href="https://modestmuse.farhansegujja.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="The Modest Muse" />
+    <meta property="og:title" content="The Modest Muse | Modesty Meets Style" />
+    <meta
+      property="og:description"
+      content="Thoughtfully selected modest fashion for women and men in Uganda. Enquire and order through WhatsApp."
+    />
+    <meta property="og:url" content="https://modestmuse.farhansegujja.com/" />
+    <meta property="og:image" content="https://modestmuse.farhansegujja.com/og-image.jpg" />
+    <meta property="og:image:alt" content="A woman wearing an earth-toned patterned veil and dress" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Manrope:wght@400..700&display=swap"
       rel="stylesheet"
     />
-    <link rel="icon" type="image/jpeg" href="/src/assets/modestmuse-logo.jpeg" />
-    <link rel="apple-touch-icon" href="/src/assets/modestmuse-logo.jpeg" />
+    <link rel="icon" type="image/png" href="/src/assets/modestmuse-icon.png" />
+    <link rel="apple-touch-icon" href="/src/assets/modestmuse-icon.png" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ClothingStore",
+        "name": "The Modest Muse",
+        "slogan": "Modesty meets style",
+        "url": "https://modestmuse.farhansegujja.com/",
+        "telephone": ["+256708425927", "+256767293243"],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kampala",
+          "addressCountry": "UG"
+        }
+      }
+    </script>
     <script type="module" src="/src/main.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
+
     <header class="site-header" data-header>
-      <a class="brand-mark" href="#top" aria-label="The Modest Muse home">
-        <img src="/src/assets/modestmuse-logo.jpeg" alt="The Modest Muse" width="1536" height="1536" />
-        <span>The Modest Muse</span>
+      <a class="brand" href="#top" aria-label="The Modest Muse, back to top">
+        <span class="brand-emblem">
+          <img src="/src/assets/modestmuse-logo.webp" alt="" width="320" height="320" />
+        </span>
+        <span class="brand-name">The Modest Muse</span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" data-menu-toggle>
-        <span class="sr-only">Toggle navigation</span>
-        <span></span><span></span>
-      </button>
-      <nav class="site-nav" id="site-navigation" aria-label="Primary navigation" data-menu>
-        <a href="#story">Our story</a>
+      <nav class="site-nav" aria-label="Primary">
         <a href="#collections">Collections</a>
+        <a href="#story">Our story</a>
+        <a href="#occasions">Occasions</a>
         <a href="#ordering">How to order</a>
-        <a class="nav-cta" href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20help%20with%20an%20order." target="_blank" rel="noreferrer">Order on WhatsApp</a>
+        <a href="#faq">FAQ</a>
       </nav>
+      <a
+        class="header-enquiry"
+        href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20help%20with%20an%20order."
+        target="_blank"
+        rel="noreferrer"
+      >
+        <span class="header-enquiry-lead">Enquire on </span>WhatsApp
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-panel"
+        data-menu-toggle
+      >
+        <span data-menu-label>Menu</span>
+      </button>
     </header>
+
+    <div class="menu-panel" id="menu-panel" data-menu>
+      <nav class="menu-nav" aria-label="Mobile">
+        <a href="#collections">Collections</a>
+        <a href="#story">Our story</a>
+        <a href="#occasions">Occasions</a>
+        <a href="#ordering">How to order</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="menu-foot">
+        <a
+          class="button button-gold"
+          href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20help%20with%20an%20order."
+          target="_blank"
+          rel="noreferrer"
+        >
+          Enquire on WhatsApp
+        </a>
+        <p class="menu-contact">
+          <a href="tel:+256708425927">0708 425 927</a>
+          <a href="tel:+256767293243">0767 293 243</a>
+          <span>Kampala, Uganda</span>
+        </p>
+      </div>
+    </div>
 
     <main id="main-content">
       <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero-image-wrap">
-          <img src="/src/assets/earth-tone-veil.jpeg" alt="A woman wearing an earth-toned patterned veil" class="hero-image" width="598" height="1080" fetchpriority="high" decoding="async" />
+        <div class="hero-stage">
+          <figure class="hero-photo">
+            <picture>
+              <source srcset="/src/assets/earth-tone-veil.avif" type="image/avif" />
+              <img
+                src="/src/assets/earth-tone-veil.webp"
+                alt="A woman wearing an earth-toned patterned veil and dress"
+                width="598"
+                height="1080"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
+          </figure>
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-word hero-word-1"><span>Modesty</span></span>
+            <span class="hero-word hero-word-2"><span>meets</span></span>
+            <span class="hero-word hero-word-3"><span><em>style.</em></span></span>
+          </h1>
         </div>
-        <div class="hero-content">
-          <p class="eyebrow">Kampala, Uganda</p>
-          <h1 id="hero-title">Modesty meets <em>style.</em></h1>
-          <p class="hero-copy">Thoughtfully selected modest pieces for women and men, made for everyday life, meaningful occasions and moments of worship.</p>
-          <a class="button button-gold" href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20help%20finding%20a%20piece." target="_blank" rel="noreferrer">Enquire on WhatsApp <span aria-hidden="true">↗</span></a>
+        <div class="hero-band">
+          <div class="hero-actions">
+            <a
+              class="button button-solid"
+              href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20help%20finding%20a%20piece."
+              target="_blank"
+              rel="noreferrer"
+            >
+              Enquire on WhatsApp
+            </a>
+            <a class="text-link text-link-down" href="#collections">Browse the collections</a>
+          </div>
+          <p class="hero-copy">
+            Thoughtfully selected modest pieces for women and men, made for everyday life, meaningful occasions and
+            moments of worship.
+          </p>
         </div>
-        <a class="hero-scroll" href="#story">Discover the collection <span aria-hidden="true">↓</span></a>
       </section>
 
-      <section class="story section-shell" id="story" aria-labelledby="story-title">
-        <div class="section-label">The Modest Muse</div>
-        <div class="story-layout">
-          <div class="story-media story-media-left">
-            <img class="story-look story-look-olive" src="/src/assets/story-look-olive.webp" alt="A woman wearing an olive patterned modest dress" width="610" height="1080" loading="lazy" decoding="async" />
-          </div>
-          <div class="story-content">
-            <div class="story-title-wrap">
-              <p class="script-line">A considered way to dress</p>
-              <h2 id="story-title">Elegance that feels true to <em>you.</em></h2>
+      <section class="collections on-dark" id="collections" aria-labelledby="collections-title">
+        <div class="page collections-head">
+          <h2 id="collections-title" data-reveal>For the way you <em>live.</em></h2>
+          <p data-reveal>
+            Explore our collection categories, then ask us on WhatsApp about current pieces, colours, sizes and
+            availability.
+          </p>
+        </div>
+        <div class="page panels" data-panels>
+          <article class="panel panel-women is-active" data-panel>
+            <div class="panel-photo">
+              <picture>
+                <source srcset="/src/assets/patterned-modest-wear.avif" type="image/avif" />
+                <img
+                  src="/src/assets/patterned-modest-wear.webp"
+                  alt="A woman wearing a grey patterned modest dress and veil"
+                  width="722"
+                  height="1280"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </div>
-            <div class="story-copy">
-              <p>We are a contemporary modest fashion and lifestyle brand built around the idea that modesty and style can exist beautifully together.</p>
-              <p>From beautiful dresses and prayer wear to traditional kanzus and carefully selected accessories, our pieces are chosen to feel comfortable, refined and versatile.</p>
+            <h3 class="panel-heading">
+              <button
+                class="panel-toggle"
+                type="button"
+                aria-expanded="true"
+                aria-disabled="true"
+                aria-controls="panel-women-detail"
+              >
+                <span class="panel-toggle-text">Women’s modest wear</span>
+              </button>
+            </h3>
+            <div class="panel-detail" id="panel-women-detail">
+              <p class="panel-title" aria-hidden="true">Women’s <em>modest wear</em></p>
+              <p class="panel-text">Modest dresses, Somali deras &amp; abayas.</p>
+              <a
+                class="text-link"
+                href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20to%20ask%20about%20women%27s%20modest%20wear%20%28dresses%2C%20Somali%20deras%20and%20abayas%29."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ask about women’s wear
+              </a>
             </div>
-          </div>
-          <div class="story-media story-media-right">
-            <img class="story-look story-look-indigo" src="/src/assets/story-look-indigo.webp" alt="A woman wearing a blue patterned modest dress" width="598" height="1080" loading="lazy" decoding="async" />
-          </div>
+          </article>
+
+          <article class="panel panel-men" data-panel>
+            <div class="panel-photo">
+              <picture>
+                <source srcset="/src/assets/mens-kanzu.avif" type="image/avif" />
+                <img
+                  src="/src/assets/mens-kanzu.webp"
+                  alt="A man wearing a dark grey kanzu"
+                  width="784"
+                  height="1168"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <h3 class="panel-heading">
+              <button
+                class="panel-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-disabled="false"
+                aria-controls="panel-men-detail"
+              >
+                <span class="panel-toggle-text">Men’s modest wear</span>
+              </button>
+            </h3>
+            <div class="panel-detail" id="panel-men-detail" inert>
+              <p class="panel-title" aria-hidden="true">Men’s <em>modest wear</em></p>
+              <p class="panel-text">Kanzus &amp; modest wear.</p>
+              <a
+                class="text-link"
+                href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20to%20ask%20about%20men%27s%20modest%20wear%20and%20kanzus."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ask about men’s wear
+              </a>
+            </div>
+          </article>
+
+          <article class="panel panel-prayer" data-panel>
+            <div class="panel-photo">
+              <picture>
+                <source srcset="/src/assets/ordering-prayer-wear.avif" type="image/avif" />
+                <img
+                  src="/src/assets/ordering-prayer-wear.webp"
+                  alt="A woman wearing a cream prayer dress and veil"
+                  width="784"
+                  height="1168"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <h3 class="panel-heading">
+              <button
+                class="panel-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-disabled="false"
+                aria-controls="panel-prayer-detail"
+              >
+                <span class="panel-toggle-text">Prayer wear</span>
+              </button>
+            </h3>
+            <div class="panel-detail" id="panel-prayer-detail" inert>
+              <p class="panel-title" aria-hidden="true">Prayer <em>wear</em></p>
+              <p class="panel-text">Practical, beautiful prayer wear for meaningful moments.</p>
+              <a
+                class="text-link"
+                href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20to%20ask%20about%20prayer%20wear."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ask about prayer wear
+              </a>
+            </div>
+          </article>
+
+          <article class="panel panel-veils" data-panel>
+            <div class="panel-photo">
+              <picture>
+                <source srcset="/src/assets/monochrome-veil.avif" type="image/avif" />
+                <img
+                  src="/src/assets/monochrome-veil.webp"
+                  alt="A woman wearing a monochrome patterned veil"
+                  width="810"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <h3 class="panel-heading">
+              <button
+                class="panel-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-disabled="false"
+                aria-controls="panel-veils-detail"
+              >
+                <span class="panel-toggle-text">Veils &amp; accessories</span>
+              </button>
+            </h3>
+            <div class="panel-detail" id="panel-veils-detail" inert>
+              <p class="panel-title" aria-hidden="true">Veils &amp; <em>accessories</em></p>
+              <p class="panel-text">Finishing touches, from veils to carefully selected accessories.</p>
+              <a
+                class="text-link"
+                href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20to%20ask%20about%20veils%20and%20accessories."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ask about veils &amp; accessories
+              </a>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section class="collections" id="collections" aria-labelledby="collections-title">
-        <div class="section-shell collections-heading">
-          <div class="section-label section-label-light">Curated collections</div>
-          <h2 id="collections-title">For the way you <em>live.</em></h2>
-          <p>Explore our collection categories, then ask us on WhatsApp about current pieces, colours, sizes and availability.</p>
-        </div>
-        <div class="collection-rail">
-          <article class="collection-card collection-card-tall">
-            <img src="/src/assets/patterned-modest-wear.jpeg" alt="A woman wearing patterned modest wear" width="722" height="1280" loading="lazy" decoding="async" />
-            <div><p>For women</p><h3>Modest dresses, Somali deras &amp; abayas</h3></div>
-          </article>
-          <article class="collection-card collection-card-offset">
-            <img src="/src/assets/mens-kanzu.jpeg" alt="A man wearing a dark grey kanzu" width="784" height="1168" loading="lazy" decoding="async" />
-            <div><p>For men</p><h3>Kanzus &amp; modest wear</h3></div>
-          </article>
-          <article class="collection-card collection-card-wide">
-            <img src="/src/assets/monochrome-veil.jpeg" alt="A woman wearing a monochrome patterned veil" width="810" height="1080" loading="lazy" decoding="async" />
-            <div><p>Finishing touches</p><h3>Prayer wear, veils &amp; accessories</h3></div>
-          </article>
-        </div>
-      </section>
-
-      <section class="moments section-shell" aria-labelledby="moments-title">
-        <div class="section-label">Choose your moment</div>
-        <div class="moments-layout">
-          <h2 id="moments-title">Pieces for every<br /><em>occasion.</em></h2>
-          <div class="moments-list">
-            <article><span aria-hidden="true"></span><div><h3>Everyday ease</h3><p>Versatile modest pieces for work, outings and daily life.</p></div></article>
-            <article><span aria-hidden="true"></span><div><h3>Gathering beautifully</h3><p>Elegant options for Eid, weddings, dinners and celebrations.</p></div></article>
-            <article><span aria-hidden="true"></span><div><h3>Worship with comfort</h3><p>Practical, beautiful prayer wear for meaningful moments.</p></div></article>
-            <article><span aria-hidden="true"></span><div><h3>Give thoughtfully</h3><p>Curated pieces for birthdays, weddings, Eid and loved ones.</p></div></article>
+      <section class="story" id="story" aria-labelledby="story-title">
+        <div class="page story-grid">
+          <h2 class="story-title" id="story-title" data-reveal>Elegance that feels true to <em>you.</em></h2>
+          <figure class="story-figure story-figure-a" data-reveal="mask">
+            <picture>
+              <source srcset="/src/assets/story-look-olive.avif" type="image/avif" />
+              <img
+                src="/src/assets/story-look-olive.webp"
+                alt="A woman wearing an olive patterned modest dress"
+                width="610"
+                height="1080"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <figcaption>Olive patterned modest dress</figcaption>
+          </figure>
+          <div class="story-text" data-reveal>
+            <p class="story-lede">
+              We are a contemporary modest fashion and lifestyle brand built around the idea that modesty and style
+              can exist beautifully together.
+            </p>
+            <p>
+              From beautiful dresses and prayer wear to traditional kanzus and carefully selected accessories, our
+              pieces are chosen to feel comfortable, refined and versatile.
+            </p>
           </div>
-          <figure class="moments-image">
-            <img src="/src/assets/moments-lavender-look.jpeg" alt="A woman wearing a lavender patterned modest dress" width="610" height="1080" loading="lazy" decoding="async" />
+          <figure class="story-figure story-figure-b" data-reveal="mask">
+            <picture>
+              <source srcset="/src/assets/story-look-indigo.avif" type="image/avif" />
+              <img
+                src="/src/assets/story-look-indigo.webp"
+                alt="A woman wearing a blue patterned modest dress"
+                width="598"
+                height="1080"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <figcaption>Blue patterned modest dress</figcaption>
           </figure>
         </div>
       </section>
 
-      <section class="ordering" id="ordering" aria-labelledby="ordering-title">
-        <div class="ordering-image"><img src="/src/assets/ordering-prayer-wear.webp" alt="A woman wearing a cream prayer dress and veil" width="784" height="1168" loading="lazy" decoding="async" /></div>
-        <div class="ordering-content">
-          <div class="section-label section-label-light">Order with ease</div>
-          <p class="script-line">Here to help you choose</p>
-          <h2 id="ordering-title">A personal way to <em>shop.</em></h2>
-          <ol>
-            <li><span>01</span><p>Browse our collection categories and note the pieces you love.</p></li>
-            <li><span>02</span><p>Message us on WhatsApp for current availability, prices and fitting help.</p></li>
-            <li><span>03</span><p>Confirm your order with the team. Delivery is available within Uganda.</p></li>
-          </ol>
-          <a class="button button-outline" href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20to%20ask%20about%20availability%2C%20prices%20or%20sizes." target="_blank" rel="noreferrer">Start an enquiry <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
+      <section class="occasions" id="occasions" aria-labelledby="occasions-title" data-tabs>
+        <div class="page occasions-grid">
+          <h2 class="occasions-title" id="occasions-title" data-reveal>Pieces for every <em>occasion.</em></h2>
 
-      <section class="faq section-shell" id="faq" aria-labelledby="faq-title">
-        <div class="faq-intro"><div class="section-label">Helpful answers</div><h2 id="faq-title">Before you <em>enquire.</em></h2></div>
-        <div class="faq-list">
-          <details><summary>What does The Modest Muse offer?<span aria-hidden="true">+</span></summary><p>We offer women’s modest wear, Somali deras, abayas, prayer dresses, men’s kanzus, men’s modest wear, accessories and gift items.</p></details>
-          <details><summary>Do you offer clothing for women and men?<span aria-hidden="true">+</span></summary><p>Yes. Our collections include thoughtfully selected modest pieces for women and men.</p></details>
-          <details><summary>How do I place an order?<span aria-hidden="true">+</span></summary><p>Send us a WhatsApp message for help with current pieces, availability, prices and placing an order.</p></details>
-          <details><summary>How can I choose a size?<span aria-hidden="true">+</span></summary><p>Available sizes vary by piece. Message our team for the current options and fitting help before ordering.</p></details>
-          <details><summary>Do you offer delivery?<span aria-hidden="true">+</span></summary><p>Yes. Delivery is available within Uganda. Contact us to confirm options for your location.</p></details>
-        </div>
-      </section>
+          <div class="occasion-tabs" role="tablist" aria-label="Occasions">
+            <button class="occasion-tab is-active" type="button" role="tab" id="tab-everyday" aria-selected="true" aria-controls="occasion-everyday">
+              Everyday ease
+            </button>
+            <button class="occasion-tab" type="button" role="tab" id="tab-gathering" aria-selected="false" aria-controls="occasion-gathering" tabindex="-1">
+              Gathering beautifully
+            </button>
+            <button class="occasion-tab" type="button" role="tab" id="tab-worship" aria-selected="false" aria-controls="occasion-worship" tabindex="-1">
+              Worship with comfort
+            </button>
+            <button class="occasion-tab" type="button" role="tab" id="tab-gifting" aria-selected="false" aria-controls="occasion-gifting" tabindex="-1">
+              Give thoughtfully
+            </button>
+          </div>
 
-      <section class="contact" id="contact" aria-labelledby="contact-title">
-        <div class="contact-content">
-          <div class="contact-line" aria-hidden="true"></div>
-          <p class="script-line">Your next piece awaits</p>
-          <h2 id="contact-title">Let’s find something<br /><em>beautiful.</em></h2>
-          <p>For order assistance, current availability, prices or fitting help, speak with The Modest Muse directly on WhatsApp.</p>
-          <a class="button button-gold" href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noreferrer">Message on WhatsApp <span aria-hidden="true">↗</span></a>
-          <div class="contact-details">
-            <div class="contact-numbers">
-              <a href="tel:+256708425927">0708 425 927</a>
-              <span aria-hidden="true">•</span>
-              <a href="tel:+256767293243">0767 293 243</a>
+          <div class="occasion-stage">
+            <div class="occasion-media is-active" data-media="everyday">
+              <p class="occasion-words" aria-hidden="true">
+                <span>work</span>
+                <span>outings</span>
+                <span><em>daily life</em></span>
+              </p>
             </div>
-            <span class="contact-location">Kampala, Uganda</span>
+            <div class="occasion-media" data-media="gathering">
+              <p class="occasion-words" aria-hidden="true">
+                <span>Eid</span>
+                <span>weddings</span>
+                <span>dinners</span>
+                <span><em>celebrations</em></span>
+              </p>
+            </div>
+            <div class="occasion-media" data-media="worship">
+              <picture>
+                <source srcset="/src/assets/ordering-prayer-wear.avif" type="image/avif" />
+                <img
+                  src="/src/assets/ordering-prayer-wear.webp"
+                  alt="A woman wearing a cream prayer dress and veil"
+                  width="784"
+                  height="1168"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <div class="occasion-media" data-media="gifting">
+              <p class="occasion-words" aria-hidden="true">
+                <span>birthdays</span>
+                <span>weddings</span>
+                <span>Eid</span>
+                <span><em>loved ones</em></span>
+              </p>
+            </div>
+          </div>
+
+          <div class="occasion-panels">
+            <div class="occasion-panel" role="tabpanel" id="occasion-everyday" aria-labelledby="tab-everyday">
+              <p>Versatile modest pieces for work, outings and daily life.</p>
+              <a
+                class="text-link"
+                href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20to%20ask%20about%20pieces%20for%20everyday%20wear."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ask about everyday pieces
+              </a>
+            </div>
+            <div class="occasion-panel" role="tabpanel" id="occasion-gathering" aria-labelledby="tab-gathering" hidden>
+              <p>Elegant options for Eid, weddings, dinners and celebrations.</p>
+              <a
+                class="text-link"
+                href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20to%20ask%20about%20pieces%20for%20Eid%2C%20weddings%20and%20celebrations."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ask about celebration pieces
+              </a>
+            </div>
+            <div class="occasion-panel" role="tabpanel" id="occasion-worship" aria-labelledby="tab-worship" hidden>
+              <p>Practical, beautiful prayer wear for meaningful moments.</p>
+              <a
+                class="text-link"
+                href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20to%20ask%20about%20prayer%20wear."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ask about prayer wear
+              </a>
+            </div>
+            <div class="occasion-panel" role="tabpanel" id="occasion-gifting" aria-labelledby="tab-gifting" hidden>
+              <p>Curated pieces for birthdays, weddings, Eid and loved ones.</p>
+              <a
+                class="text-link"
+                href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20help%20choosing%20a%20gift."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ask for gift ideas
+              </a>
+            </div>
           </div>
         </div>
-        <figure class="contact-image">
-          <img src="/src/assets/contact-charcoal-look.jpeg" alt="A woman wearing a charcoal patterned modest dress" width="610" height="1080" loading="lazy" decoding="async" />
-        </figure>
+      </section>
+
+      <section class="ordering on-dark" id="ordering" aria-labelledby="ordering-title">
+        <div class="page ordering-grid">
+          <figure class="ordering-figure" data-reveal="mask">
+            <picture>
+              <source srcset="/src/assets/moments-lavender-look.avif" type="image/avif" />
+              <img
+                src="/src/assets/moments-lavender-look.webp"
+                alt="A woman wearing a lavender patterned modest dress"
+                width="610"
+                height="1080"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </figure>
+          <div class="ordering-content">
+            <h2 id="ordering-title" data-reveal>A personal way to <em>shop.</em></h2>
+            <ol class="steps" data-stagger>
+              <li data-reveal>
+                <span class="step-number" aria-hidden="true">1</span>
+                <div>
+                  <h3>Browse</h3>
+                  <p>Look through our collection categories and note the pieces you love.</p>
+                </div>
+              </li>
+              <li data-reveal>
+                <span class="step-number" aria-hidden="true">2</span>
+                <div>
+                  <h3>Ask</h3>
+                  <p>Message us on WhatsApp for current availability and prices.</p>
+                </div>
+              </li>
+              <li data-reveal>
+                <span class="step-number" aria-hidden="true">3</span>
+                <div>
+                  <h3>Fit</h3>
+                  <p>Sizes vary by piece, so our team helps you choose before you order.</p>
+                </div>
+              </li>
+              <li data-reveal>
+                <span class="step-number" aria-hidden="true">4</span>
+                <div>
+                  <h3>Confirm</h3>
+                  <p>Confirm your order with the team. Delivery is available within Uganda.</p>
+                </div>
+              </li>
+            </ol>
+            <a
+              class="button button-gold"
+              href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20to%20ask%20about%20availability%2C%20prices%20or%20sizes."
+              target="_blank"
+              rel="noreferrer"
+            >
+              Start an enquiry
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <div class="page faq-grid">
+          <h2 id="faq-title" data-reveal>Before you <em>enquire.</em></h2>
+          <div class="faq-list">
+            <details name="faq">
+              <summary>What does The Modest Muse offer?</summary>
+              <p>
+                We offer women’s modest wear, Somali deras, abayas, prayer dresses, men’s kanzus, men’s modest wear,
+                accessories and gift items.
+              </p>
+            </details>
+            <details name="faq">
+              <summary>Do you offer clothing for women and men?</summary>
+              <p>Yes. Our collections include thoughtfully selected modest pieces for women and men.</p>
+            </details>
+            <details name="faq">
+              <summary>How do I place an order?</summary>
+              <p>
+                Send us a WhatsApp message for help with current pieces, availability, prices and placing an order.
+              </p>
+            </details>
+            <details name="faq">
+              <summary>How can I choose a size?</summary>
+              <p>
+                Available sizes vary by piece. Message our team for the current options and fitting help before
+                ordering.
+              </p>
+            </details>
+            <details name="faq">
+              <summary>Do you offer delivery?</summary>
+              <p>Yes. Delivery is available within Uganda. Contact us to confirm options for your location.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing on-dark" id="contact" aria-labelledby="closing-title" data-closing>
+        <div class="page closing-grid">
+          <div class="closing-text">
+            <h2 id="closing-title" data-reveal>Let’s find something <em>beautiful.</em></h2>
+            <p data-reveal>
+              For order assistance, current availability, prices or fitting help, speak with The Modest Muse directly
+              on WhatsApp.
+            </p>
+            <a
+              class="button button-gold"
+              href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20to%20enquire."
+              target="_blank"
+              rel="noreferrer"
+            >
+              Message on WhatsApp
+            </a>
+          </div>
+          <figure class="closing-figure" data-reveal="mask">
+            <picture>
+              <source srcset="/src/assets/contact-charcoal-look.avif" type="image/avif" />
+              <img
+                src="/src/assets/contact-charcoal-look.webp"
+                alt="A woman wearing a charcoal patterned modest dress"
+                width="610"
+                height="1080"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </figure>
+        </div>
       </section>
     </main>
-    <footer class="site-footer"><span>© <span data-year></span> The Modest Muse</span><a href="#top">Back to top ↑</a></footer>
+
+    <footer class="site-footer on-dark" data-footer>
+      <div class="page footer-top">
+        <a class="footer-logo" href="#top" aria-label="The Modest Muse, back to top">
+          <img
+            src="/src/assets/modestmuse-logo.webp"
+            alt="The Modest Muse logo: a dress form wrapped in gold leaves, with the tagline Modesty meets style"
+            width="320"
+            height="320"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#collections">Collections</a>
+          <a href="#story">Our story</a>
+          <a href="#occasions">Occasions</a>
+          <a href="#ordering">How to order</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="footer-contact">
+          <a href="tel:+256708425927">0708 425 927</a>
+          <a href="tel:+256767293243">0767 293 243</a>
+          <span>Kampala, Uganda</span>
+        </div>
+      </div>
+      <p class="footer-wordmark" aria-hidden="true">
+        <span class="wordmark-line"><span>The Modest <em>Muse</em></span></span>
+      </p>
+      <div class="page footer-base">
+        <span>© <span data-year></span> The Modest Muse</span>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <div class="enquiry-dock" data-dock>
+      <a
+        class="button button-gold"
+        href="https://wa.me/256708425927?text=Hello%20The%20Modest%20Muse%2C%20I%20would%20like%20to%20enquire."
+        target="_blank"
+        rel="noreferrer"
+      >
+        Ask on WhatsApp
+      </a>
+    </div>
   </body>
 </html>
