@@ -91,6 +91,10 @@ body.menu-open {
   overflow: hidden;
 }
 
+picture {
+  display: contents;
+}
+
 img {
   display: block;
   max-width: 100%;
@@ -1287,11 +1291,11 @@ details p {
 }
 
 .js .hero-photo {
-  animation: photo-reveal 1.6s var(--ease-out) 0.05s both;
+  animation: photo-reveal 1.1s var(--ease-out) 0.05s both;
 }
 
 .js .hero-photo img {
-  animation: photo-settle 2.2s var(--ease-out) 0.05s both;
+  animation: photo-settle 1.6s var(--ease-out) 0.05s both;
 }
 
 .js .hero-band {
